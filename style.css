@@ -1,0 +1,10 @@
+.completed{
+    opacity = 0.6;
+    text-decoration: line-through;
+}
+.activity-card{
+    transition : transform 0.2s ease;
+}
+.activity-card:hover{
+    transform : translateY(-4px);
+}
